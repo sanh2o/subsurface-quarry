@@ -1,0 +1,60 @@
+{
+  "sculta": [
+    {
+      "slug": "tbm_mass_balance",
+      "engine": "Sculta 0.4.7 (--strict --scene)",
+      "resolution": "600\u00d7600 turntable / 960\u00d7960 hero",
+      "frames": 24,
+      "hero_webp": "assets/renders/tbm_mass_balance_hero.webp",
+      "blueprint_svg": "assets/renders/tbm_mass_balance_blueprint.svg",
+      "frames_pattern": "assets/renders/tbm_mass_balance_frames/f_{i:02d}.webp",
+      "wall_seconds": 3.41
+    },
+    {
+      "slug": "haul_corridor_modes",
+      "engine": "Sculta 0.4.7 (--strict --scene)",
+      "resolution": "600\u00d7600 turntable / 960\u00d7960 hero",
+      "frames": 24,
+      "hero_webp": "assets/renders/haul_corridor_modes_hero.webp",
+      "blueprint_svg": "assets/renders/haul_corridor_modes_blueprint.svg",
+      "frames_pattern": "assets/renders/haul_corridor_modes_frames/f_{i:02d}.webp",
+      "wall_seconds": 3.61
+    },
+    {
+      "slug": "india_rock_cube",
+      "engine": "Sculta 0.4.7 (--strict --scene)",
+      "resolution": "600\u00d7600 turntable / 960\u00d7960 hero",
+      "frames": 24,
+      "hero_webp": "assets/renders/india_rock_cube_hero.webp",
+      "blueprint_svg": "assets/renders/india_rock_cube_blueprint.svg",
+      "frames_pattern": "assets/renders/india_rock_cube_frames/f_{i:02d}.webp",
+      "wall_seconds": 3.32
+    }
+  ],
+  "blender": [
+    {
+      "slug": "urban_subsurface_cutaway",
+      "engine": "Blender 4.2.3 LTS (Cycles CPU + OIDN)",
+      "resolution": "1024\u00d7640",
+      "samples": 12,
+      "webp": "assets/renders/urban_subsurface_cutaway.webp",
+      "wall_seconds": 26.98
+    },
+    {
+      "slug": "basalt_vs_alluvium",
+      "engine": "Blender 4.2.3 LTS (Cycles CPU + OIDN)",
+      "resolution": "1024\u00d7640",
+      "samples": 12,
+      "webp": "assets/renders/basalt_vs_alluvium.webp",
+      "wall_seconds": 61.81
+    },
+    {
+      "slug": "robotic_quarry_vs_cavern",
+      "engine": "Blender 4.2.3 LTS (Cycles CPU + OIDN)",
+      "resolution": "1024\u00d7640",
+      "samples": 12,
+      "webp": "assets/renders/robotic_quarry_vs_cavern.webp",
+      "wall_seconds": 30.05
+    }
+  ]
+}

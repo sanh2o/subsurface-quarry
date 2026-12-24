@@ -1,0 +1,127 @@
+{
+  "source": "OpenAlex REST API (live DOI-verified)",
+  "fetched_at": "2026-12-23",
+  "count": 12,
+  "papers": [
+    {
+      "topic": "tunnel_muck",
+      "doi": "10.3844/ajessp.2011.338.347",
+      "url": "https://doi.org/10.3844/ajessp.2011.338.347",
+      "title": "Main Aspects of Tunnel Muck Recycling",
+      "authors": "Rossana Bellopede, Fabrizio Brusco, Pierpaolo Oreste, Maurizio Pepino",
+      "journal": "American Journal of Environmental Sciences",
+      "year": 2011,
+      "citations": 60
+    },
+    {
+      "topic": "tunnel_muck",
+      "doi": "10.1016/j.cscm.2024.e02867",
+      "url": "https://doi.org/10.1016/j.cscm.2024.e02867",
+      "title": "Re-using excavated rock from underground tunneling activities to develop eco-friendly ultrahigh performance concrete",
+      "authors": "Qi Luo, Pengfei Liu, Min Wu",
+      "journal": "Case Studies in Construction Materials",
+      "year": 2024,
+      "citations": 27
+    },
+    {
+      "topic": "sand_scarcity",
+      "doi": "10.21203/rs.3.rs-10709286/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-10709286/v1",
+      "title": "The Tragedy of Sand Commons and Environmental Justice in India\u2019s Riverine Ecosystems",
+      "authors": "Vikas Kumar, Sharma K. Saurav",
+      "journal": "Research Square",
+      "year": 2026,
+      "citations": 0
+    },
+    {
+      "topic": "sand_scarcity",
+      "doi": "10.1038/d41586-019-02042-4",
+      "url": "https://doi.org/10.1038/d41586-019-02042-4",
+      "title": "Time is running out for sand",
+      "authors": "Mette Bendixen, Jim Best, Christopher Hackney, Lars L\u00f8nsmann Iversen",
+      "journal": "Nature",
+      "year": 2019,
+      "citations": 694
+    },
+    {
+      "topic": "msand",
+      "doi": "10.1016/j.powtec.2016.12.020",
+      "url": "https://doi.org/10.1016/j.powtec.2016.12.020",
+      "title": "Three dimensional shape analysis of concrete aggregate fines produced by VSI crushing",
+      "authors": "Rolands Cepur\u012btis, Edward J. Garboczi, Stefan Jacobsen",
+      "journal": "Powder Technology",
+      "year": 2016,
+      "citations": 40
+    },
+    {
+      "topic": "low_carbon_cement",
+      "doi": "10.1016/j.cemconres.2018.03.015",
+      "url": "https://doi.org/10.1016/j.cemconres.2018.03.015",
+      "title": "Eco-efficient cements: Potential economically viable solutions for a low-CO2 cement-based materials industry",
+      "authors": "Karen Louise Scrivener, Vanderley Moacyr John, Ellis M. Gartner",
+      "journal": "Cement and Concrete Research",
+      "year": 2018,
+      "citations": 4710
+    },
+    {
+      "topic": "urban_underground",
+      "doi": "10.1016/j.tust.2015.11.012",
+      "url": "https://doi.org/10.1016/j.tust.2015.11.012",
+      "title": "Urban underground space: Solving the problems of today\u2019s cities",
+      "authors": "Wout Broere",
+      "journal": "Tunnelling and Underground Space Technology",
+      "year": 2015,
+      "citations": 702
+    },
+    {
+      "topic": "underground_quarry",
+      "doi": "10.1007/s12371-023-00845-6",
+      "url": "https://doi.org/10.1007/s12371-023-00845-6",
+      "title": "Geomorphology of Abandoned Underground Slate Mines in Czechia",
+      "authors": "Krist\u00fdna Schuchov\u00e1, Jan Lenart, V\u00e1clav Stacke",
+      "journal": "Geoheritage",
+      "year": 2023,
+      "citations": 10
+    },
+    {
+      "topic": "freight_energy",
+      "doi": "10.1016/j.apenergy.2011.03.015",
+      "url": "https://doi.org/10.1016/j.apenergy.2011.03.015",
+      "title": "Modeling and energy efficiency optimization of belt conveyors",
+      "authors": "Shirong Zhang, Xiaohua Xia",
+      "journal": "Applied Energy",
+      "year": 2011,
+      "citations": 199
+    },
+    {
+      "topic": "rail_freight",
+      "doi": "10.2172/6233628",
+      "url": "https://doi.org/10.2172/6233628",
+      "title": "Energy-intensity and related parameters of selected transportation modes: freight movements",
+      "authors": "A B Rose",
+      "journal": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "year": 1979,
+      "citations": 0
+    },
+    {
+      "topic": "recycled_agg",
+      "doi": "10.54060/a2zjournals.jmce.44",
+      "url": "https://doi.org/10.54060/a2zjournals.jmce.44",
+      "title": "Performance of Concrete Materials Containing Recycled Aggregate from Construction and Demolition Waste in India",
+      "authors": "Devesh Ojha",
+      "journal": "Journal of Mechanical and Construction Engineering (JMCE)",
+      "year": 2024,
+      "citations": 2
+    },
+    {
+      "topic": "rock_flour",
+      "doi": "10.35338/ejasr.2021.3802",
+      "url": "https://doi.org/10.35338/ejasr.2021.3802",
+      "title": "Experimental Study of Sugarcane Bagasse Ash and Quarry Dust in Partial Replacement of Brick Material",
+      "authors": "P. Parthiban, Gunasekar S, M. J. Anju",
+      "journal": "Emperor Journal of Applied Scientific Research",
+      "year": 2021,
+      "citations": 1
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.55cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{ink}{HTML}{1F272D}
+\definecolor{teal}{HTML}{1A6B6D}
+\definecolor{muted}{HTML}{4C5760}
+\definecolor{terra}{HTML}{C0553A}
+
+\hypersetup{colorlinks=true, linkcolor=teal, urlcolor=teal, citecolor=teal}
+
+\title{\textbf{Mining Your Own City's Bedrock:}\\
+\large Sustainable Aggregate, Autonomous Tunneling, and Earth-Moving Physics\\
+for India's 10--20$\times$ Concrete Boom (2040--2060)}
+\author{SubsurfaceQuarry Observatory \quad\textperiodcentered\quad Tier 2 Technical Monograph (Owner-Only Build)}
+\date{December 23, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We evaluate a positive-abundance 2040--2060 scenario in which India deploys 10--30$\times$ today's electricity generation from renewables, storage, and global fusion/nuclear spillovers, construction costs fall by roughly 80\%, carbon-neutral concrete reaches parity, and China is already infrastructure-saturated. Under a 10--20$\times$ surge in concrete consumption (15$\times$ central case), India's annual demand for fine sand and coarse stone climbs to \textbf{34.1~Gt/yr} (681.9~Gt cumulative over 20 years, a solid bedrock cube 6.28~km on a side), exceeding sustainable fluvial replenishment ($\sim$0.12~Gt/yr) by \textbf{107.5$\times$}. First-principles energy accounting shows that crushing, hauling, and boring this rock consumes only \textbf{1.25\%} of a 10$\times$ grid (18,000~TWh/yr). Energy is therefore not the bottleneck; geology, haul distance, and urban truck saturation govern sustainability. Modeling autonomous Tunnel Boring Machines (TBMs) at \textbf{INR~100~Cr/km} (real 2025 INR, down 10$\times$ from INR~1,000~Cr/km), a single 12.5~m Deccan basalt bore yields 0.266~Mt/km of net usable aggregate after 10.0\% segmental-lining self-consumption, generating a \textbf{INR~9.64~Cr/km} net credit ($\sim$19~Cr/km twin-tube). Nationally, 10--20$\times$ more linear tunneling supplies only \textbf{0.79\%--1.57\%} of aggregate demand. However, inside Peninsular hard-rock megacities (Mumbai, Bengaluru, Hyderabad, Pune), pairing linear tunnels with functional subsurface caverns replaces 22--37\% of urban-core demand locally and beats autonomous 40~t electric tippers past \textbf{58.5~km} (conveyors past \textbf{76.2~km}). Deep Indo-Gangetic alluvial plains (Delhi-NCR, Kolkata, Lucknow--Patna) yield zero coarse rock and must rely on electrified unit rail beyond \textbf{70.0~km} and coastal electric barges.
+\end{abstract}
+
+\section{Introduction \& Empirical-vs-Scenario Discipline}
+Rapid decarbonization and cheap abundant power invert the twentieth-century economics of infrastructure. Rather than scarcity of energy or capital, the physical binding constraint of a 10--20$\times$ Indian concrete boom is moving tens of gigatonnes of rock and manufactured sand (M-sand) without destroying rivers or saturating urban highways. Throughout this monograph we separate \textbf{empirical 2025 baselines} from \textbf{2040--2060 scenario parameters} (Table~\ref{tab:params}).
+
+\begin{table}[h]
+\centering
+\small
+\caption{Explicit Separation of Empirical 2025 Baselines and 2040--2060 Scenario Parameters.}
+\label{tab:params}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Parameter & Value & Class / Basis \\
+\midrule
+India cement production baseline & 430 Mt/yr & Empirical 2025 (USGS MCS / CMA) \\
+Structural concrete mix (IS~456 / 10262) & 350 / 700 / 1,150 / 175 kg/m$^3$ & Empirical (cem / sand / coarse / water) \\
+Competent basalt/granite in-situ density & 2.75 t/m$^3$ & Empirical (range 2.72--2.85 t/m$^3$) \\
+Indicative sustainable river-sand cap & 0.12 Gt/yr & Empirical order of magnitude \\
+India electricity grid baseline & 1,800 TWh/yr & Empirical 2025 \\
+Urban twin-tube metro TBM baseline & INR 1,000 Cr/km & Empirical 2025 (real INR) \\
+Concrete demand multiplier (2040--2060) & 10--20$\times$ (15$\times$ central) & Scenario (positive abundance) \\
+Grid electricity multiplier (2040--2060) & 10--30$\times$ (INR 2.00/kWh) & Scenario (renewables / fusion spillover) \\
+Autonomous TBM target corridor cost & INR 100 Cr/km & Scenario (real 2025 INR) \\
+Specific VSI crushing / TBM boring energy & 5.0 / 12.0 kWh/t & Engineering benchmark \\
+Cavern subsurface lease credit (default) & INR 120 / tonne & Scenario (data / cold / storm vaults) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Material Scale vs. Energy Abundance}
+Using the IS~456 structural concrete mix (2,375~kg/m$^3$), 430~Mt/yr of cement corresponds to 1.229~B~m$^3$/yr of concrete and 2.273~Gt/yr of aggregate (0.860~Gt fine sand + 1.413~Gt coarse rock). Scaling linearly to 10$\times$, 15$\times$, and 20$\times$ yields 22.7, \textbf{34.1}, and 45.5~Gt/yr of aggregate, requiring 8.27, 12.40, and 16.53~km$^3$/yr of solid intact bedrock. Figure~\ref{fig:fig1} demonstrates that river sand covers under 1\% of fine-sand demand at 15$\times$ (107.5$\times$ overshoot), making vertical-shaft-impactor (VSI) M-sand with $<$75~$\mu$m rock-flour reuse mandatory. Crucially, rock crushing, electric haulage (65~km mean), and 10$\times$ national tunneling consume only \textbf{1.25\%} of an 18,000~TWh/yr grid (0.42\% at 30$\times$).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.98\textwidth]{fig1_macro_mass_energy.pdf}
+\caption{India 2040--2060 aggregate appetite against sustainable river sand replenishment (A) and electricity share across 1$\times$--30$\times$ national grids for the 15$\times$ concrete case (B).}
+\label{fig:fig1}
+\end{figure}
+
+\section{Autonomous TBMs: INR~1,000 $\to$ INR~100 Cr/km \& Co-Production}
+A six-lever waterfall bridges real 2025 metro corridor costs (INR~1,000~Cr/km) to the 2050 target (INR~100~Cr/km): autonomous 5--8$\times$ continuous advance ($-$280), reusable fleet TBMs and continuous lining ($-$190), mined modular cavern stations ($-$175), 24/7 schedule compression collapsing interest during construction ($-$125), 80\% cheaper green materials and power ($-$111), and closed-loop muck-to-aggregate credits ($-$19 for a twin-tube 12.5~m hard-rock corridor).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.98\textwidth]{fig2_tbm_cost_bridge.pdf}
+\caption{Waterfall bridge from INR~1,000 to INR~100~Cr/km (A) and circular-bore rock yield, lining self-consumption, and net surplus across four tunnel classes comparing Deccan basalt against Indo-Gangetic alluvium (B).}
+\label{fig:fig2}
+\end{figure}
+
+For a single 12.5~m diameter bore in Deccan basalt ($\rho = 2.85$~t/m$^3$, 0.50~m segmental lining), total excavation reaches 0.350~Mt/km; lining concrete consumes 10.0\% of bore mass (0.035~Mt/km), leaving \textbf{0.266~Mt/km} net usable aggregate at 86\% combined coarse+M-sand recovery. Valued net of enclosed VSI crushing and shaft hoisting (INR~145/t), co-produced rock offsets \textbf{INR~9.64~Cr/km} per single bore (9.6\% of INR~100~Cr/km). Nationally, however, increasing total boring 10$\times$ (2,200~km/yr) to 20$\times$ (4,400~km/yr) with 65\% in competent rock supplies only \textbf{0.79\%--1.57\%} of India's 15$\times$ aggregate demand. Linear tunnels are a transformative \emph{urban} wedge, not a national replacement for rim quarries.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.46\textwidth]{../visuals/out/urban_subsurface_cutaway.png}\hfill
+\includegraphics[width=0.46\textwidth]{../visuals/out/tbm_mass_balance/tbm_mass_balance_hero.png}
+\caption{Dual-engine 3D synthesis: Blender~4.2.3 Cycles cutaway of a 2050 hard-rock Indian megacity subsurface (left) and Sculta~0.4.7 CAD exploded mass-balance assembly of a 12.5~m TBM bore showing 10\% lining return vs. coarse/M-sand/filler outputs (right).}
+\label{fig:renders}
+\end{figure}
+
+\section{The Distance of Moving Earth: Five-Mode Comparison}
+Because aggregate is low-value and dense, haul distance dominates delivered price. At INR~2.00/kWh renewable power and a common INR~180/t rim-quarry rock face cost (real 2025 INR):
+\begin{itemize}
+\item \textbf{Autonomous 40~t Electric Tipper} (0.055~kWh/t-km, INR~2.40/t-km + INR~35/t terminal) wins only \textbf{0--10.8~km}. Moving 50~Mt/yr purely by truck demands 1.25~M loaded trips/yr (357 trucks/hr both ways; one loaded 40~t tipper every 20.2~s).
+\item \textbf{Covered Overland Pipe Conveyor} (0.020~kWh/t-km, INR~1.75/t-km + INR~42/t terminal) beats trucking past \textbf{10.8~km} and dominates steady \textbf{11--70~km} quarry-to-city corridors with zero dust and no empty return trip.
+\item \textbf{Electrified Heavy-Haul Unit Rail} (0.015~kWh/t-km, INR~0.85/t-km + INR~105/t terminal) wins beyond \textbf{70.0~km} and anchors alluvial-plain supply.
+\item \textbf{Coastal Electric Barge} (0.011~kWh/t-km, INR~0.55/t-km + INR~145/t dual-port terminal) overtakes rail past \textbf{134.2~km} where maritime corridors exist.
+\item \textbf{Dedicated Urban Subsurface Cavern Quarry} (net of INR~120/t space-lease credit for data centers, cold logistics, or stormwater storage) reaches \textbf{INR~355/t} delivered, crossing over e-trucks at \textbf{58.5~km}, conveyors at \textbf{76.2~km}, and unit rail at \textbf{82.7~km}.
+\end{itemize}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{fig3_transport_crossover.pdf}
+\caption{Delivered aggregate cost (INR/t, real 2025) across five electric earth-moving modes from 0 to 300~km.}
+\label{fig:fig3}
+\end{figure}
+
+\section{10-City Indian Geological Atlas}
+India's metros divide sharply across the Peninsular shield boundary (Figure~\ref{fig:fig4}). Hard-rock cities (Mumbai MMR, Bengaluru, Hyderabad, Pune, Chennai, Nagpur) can combine 3--4\% linear TBM muck, 18--34\% functional subsurface caverns, and 12\% circular C\&D recycled concrete aggregate (RCA), leaving 51--66\% to nearby rim quarries via barge, pipe conveyor, or short-haul e-trucks. Deep Indo-Gangetic alluvial cities (Delhi-NCR, Kolkata, Lucknow--Patna, Ahmedabad--Surat) have 220--1,200~m of unconsolidated silt/clay/aquifers, yielding zero structural coarse rock; their sustainable path combines 12\% circular RCA with 88\% rim rock moved via heavy-haul electric rail or coastal barges, saving INR~5,630--16,612~Cr/yr per metro corridor relative to all-trucking.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{fig4_india_city_geology.pdf}
+\caption{Optimal 2050 sustainable aggregate portfolio for 10 Indian megacities at 15$\times$ concrete demand.}
+\label{fig:fig4}
+\end{figure}
+
+\section{Conclusions \& Key Limitations}
+Under energy abundance, sustainable 10--20$\times$ concrete construction in India requires \textbf{three distinct solutions}: (1) closed-loop TBM bores and functional subsurface caverns beneath dense Peninsular hard-rock cities; (2) zero-dust solar-powered robotic rim quarries linked by covered overland pipe conveyors (11--70~km); and (3) electrified heavy-haul unit rail and coastal barges feeding Indo-Gangetic alluvial cities beyond 70~km, paired with mandatory M-sand shaping and rock-flour SCM reuse. Key limitations include simplified linear transport cost curves, static 2050 cavern real-estate credits, absence of explicit hydrogeological dewatering risks in deep urban aquifers, and non-site-specific rock quality (RQD / alkali-silica reactivity) checks that require geotechnical borehole validation before construction.
+
+\section*{Selected Verified References (OpenAlex Live DOI Ledger)}
+\small
+\begin{enumerate}
+\item Bellopede, R., Brusco, F., Oreste, P., Pepino, M. (2011). Main Aspects of Tunnel Muck Recycling. \textit{Am. J. Environ. Sci.} \url{https://doi.org/10.3844/ajessp.2011.338.347}
+\item Luo, Q., Liu, P., Wu, M. (2024). Re-using excavated rock from underground tunneling activities to develop eco-friendly ultrahigh performance concrete. \textit{Case Stud. Constr. Mater.} \url{https://doi.org/10.1016/j.cscm.2024.e02867}
+\item Bendixen, M., Best, J., Hackney, C., Iversen, L.~L. (2019). Time is running out for sand. \textit{Nature}. \url{https://doi.org/10.1038/d41586-019-02042-4}
+\item Cepur\={\i}tis, R., Garboczi, E.~J., Jacobsen, S. (2016). Three dimensional shape analysis of concrete aggregate fines produced by VSI crushing. \textit{Powder Technol.} \url{https://doi.org/10.1016/j.powtec.2016.12.020}
+\item Scrivener, K.~L., John, V.~M., Gartner, E.~M. (2018). Eco-efficient cements: Potential economically viable solutions for a low-CO$_2$ cement-based materials industry. \textit{Cem. Concr. Res.} \url{https://doi.org/10.1016/j.cemconres.2018.03.015}
+\item Broere, W. (2015). Urban underground space: Solving the problems of today's cities. \textit{Tunn. Undergr. Space Technol.} \url{https://doi.org/10.1016/j.tust.2015.11.012}
+\item Zhang, S., Xia, X. (2011). Modeling and energy efficiency optimization of belt conveyors. \textit{Appl. Energy}. \url{https://doi.org/10.1016/j.apenergy.2011.03.015}
+\item Ojha, D. (2024). Performance of Concrete Materials Containing Recycled Aggregate from Construction and Demolition Waste in India. \textit{JMCE}. \url{https://doi.org/10.54060/a2zjournals.jmce.44}
+\end{enumerate}
+
+\end{document}
